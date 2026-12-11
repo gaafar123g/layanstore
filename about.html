@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>من نحن | ليان ستور</title>
+<meta name="description" content="تعرّفي على ليان ستور: متجر إلكتروني مصري للملابس الحريمي وملابس الأطفال بشحن لجميع المحافظات.">
+<meta name="theme-color" content="#A85A62">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ليان ستور | Layan Store">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="من نحن | ليان ستور">
+<meta property="og:description" content="تعرّفي على ليان ستور: متجر إلكتروني مصري للملابس الحريمي وملابس الأطفال بشحن لجميع المحافظات.">
+<meta property="og:image" content="images/og-image.jpg">
+<meta property="og:url" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about" data-nav="about">
+<div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="جارٍ التحميل">
+  <div class="pre-box">
+    <div class="pre-ring">
+      <svg viewBox="0 0 168 168" aria-hidden="true"><circle cx="84" cy="84" r="78" fill="none" stroke="#E9D9BF" stroke-width="3"/><circle cx="84" cy="84" r="78" fill="none" stroke="#B8935F" stroke-width="4" stroke-linecap="round" stroke-dasharray="120 371"/></svg>
+      <img src="images/logo-mark.png" alt="" width="70" height="92">
+    </div>
+    <div class="pre-name">Layan Store</div>
+    <div class="pre-ar">ليان ستور</div>
+    <div class="pre-bar"><i></i></div>
+    <div class="pre-note">لحظات ويفتح المتجر…</div>
+  </div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('preloader'), root = document.documentElement;
+  var skip = false;
+  try { skip = document.body.dataset.page !== 'home' && sessionStorage.getItem('layan_seen') === '1'; sessionStorage.setItem('layan_seen', '1'); } catch (e) {}
+  if (skip || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { el.parentNode.removeChild(el); window.__layanReady = true; return; }
+  root.classList.add('is-loading');
+  function finish() {
+    el.classList.add('done'); root.classList.remove('is-loading');
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 800);
+    window.__layanReady = true; document.dispatchEvent(new Event('layan:ready'));
+  }
+  var wait = Math.max(0, 2000 - (window.performance ? performance.now() : 0));
+  setTimeout(finish, wait);
+})();
+</script>
+<div id="site-header"></div>
+<noscript><div style="padding:2rem;text-align:center">يرجى تفعيل JavaScript لتصفّح متجر ليان ستور.</div></noscript>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="مسار التنقل"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li><li class="breadcrumb-item active" aria-current="page">من نحن</li></ol></nav>
+    <h1>من نحن</h1>
+    <p>قصة ليان ستور وما نؤمن به.</p>
+  </div>
+</section>
+<div class="container page-body">
+  <div class="row g-4 align-items-center">
+    <div class="col-lg-7">
+      <span class="eyebrow">Our story</span>
+      <h2 class="fw-bold mb-3">ليان ستور… أناقة ناعمة لكِ ولأطفالك</h2>
+      <p>ليان ستور متجر إلكتروني مصري متخصص في الملابس الحريمي وملابس الأطفال. بدأنا بفكرة بسيطة: أن تجد كل أسرة قطعًا أنيقة ومريحة بأسعار مناسبة، وأن يكون الشراء أسهل ما يمكن.</p>
+      <p>نعمل أونلاين بالكامل، ونوصّل طلباتك لجميع محافظات جمهورية مصر العربية. تختارين اللون والمقاس، وتُتمّين طلبك خلال دقائق عبر السلة أو مباشرة من خلال واتساب، ونكون معك في كل خطوة حتى يصلك الطلب.</p>
+      <p class="mb-4">نحرص على أن تعبّر كل قطعة عن ذوقك: ألوان هادئة، قصّات عصرية، وتفاصيل ناعمة تشبه اسم العلامة.</p>
+      <div class="d-flex flex-wrap gap-2"><a class="btn btn-brand btn-lg" href="products.html">تصفحي المنتجات</a><a class="btn btn-soft btn-lg" href="contact.html">تواصلي معنا</a></div>
+    </div>
+    <div class="col-lg-5"><div class="about-card"><img src="images/logo-mark.png" alt="شعار ليان ستور - حرف L داخل إطار بيضاوي"><h3 class="mt-3 mb-0">ليان ستور</h3><p class="text-muted mb-0 letter-spacing">LAYAN STORE</p></div></div>
+  </div>
+  <div class="section-head mt-5 pt-3"><span class="eyebrow">Our values</span><h2>ما نؤمن به</h2><div class="heart-line"><i class="bi bi-heart-fill"></i></div></div>
+  <div class="row g-3 g-lg-4"><div class="col-sm-6 col-lg-3"><div class="value"><i class="bi bi-gem"></i><h3>جودة مدروسة</h3><p>نختار الخامات والقصّات بعناية لتناسب الاستخدام اليومي وراحة الصغار.</p></div></div><div class="col-sm-6 col-lg-3"><div class="value"><i class="bi bi-tags"></i><h3>أسعار عادلة</h3><p>نؤمن أن الأناقة حق للجميع، لذلك نقدّم أسعارًا مناسبة وعروضًا موسمية.</p></div></div><div class="col-sm-6 col-lg-3"><div class="value"><i class="bi bi-chat-heart"></i><h3>تواصل قريب</h3><p>نرد على استفساراتك عبر واتساب ونساعدك في اختيار المقاس واللون.</p></div></div><div class="col-sm-6 col-lg-3"><div class="value"><i class="bi bi-box2-heart"></i><h3>توصيل لكل مصر</h3><p>نشحن لجميع المحافظات ونحرص على وصول طلبك بحالة ممتازة.</p></div></div></div>
+</div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

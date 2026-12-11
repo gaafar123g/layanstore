@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل معنا | ليان ستور</title>
+<meta name="description" content="تواصلي مع ليان ستور عبر واتساب أو الهاتف أو البريد الإلكتروني، ونحن نرد على استفساراتك يوميًا.">
+<meta name="theme-color" content="#A85A62">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ليان ستور | Layan Store">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="تواصل معنا | ليان ستور">
+<meta property="og:description" content="تواصلي مع ليان ستور عبر واتساب أو الهاتف أو البريد الإلكتروني، ونحن نرد على استفساراتك يوميًا.">
+<meta property="og:image" content="images/og-image.jpg">
+<meta property="og:url" content="">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact" data-nav="contact">
+<div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="جارٍ التحميل">
+  <div class="pre-box">
+    <div class="pre-ring">
+      <svg viewBox="0 0 168 168" aria-hidden="true"><circle cx="84" cy="84" r="78" fill="none" stroke="#E9D9BF" stroke-width="3"/><circle cx="84" cy="84" r="78" fill="none" stroke="#B8935F" stroke-width="4" stroke-linecap="round" stroke-dasharray="120 371"/></svg>
+      <img src="images/logo-mark.png" alt="" width="70" height="92">
+    </div>
+    <div class="pre-name">Layan Store</div>
+    <div class="pre-ar">ليان ستور</div>
+    <div class="pre-bar"><i></i></div>
+    <div class="pre-note">لحظات ويفتح المتجر…</div>
+  </div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('preloader'), root = document.documentElement;
+  var skip = false;
+  try { skip = document.body.dataset.page !== 'home' && sessionStorage.getItem('layan_seen') === '1'; sessionStorage.setItem('layan_seen', '1'); } catch (e) {}
+  if (skip || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { el.parentNode.removeChild(el); window.__layanReady = true; return; }
+  root.classList.add('is-loading');
+  function finish() {
+    el.classList.add('done'); root.classList.remove('is-loading');
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 800);
+    window.__layanReady = true; document.dispatchEvent(new Event('layan:ready'));
+  }
+  var wait = Math.max(0, 2000 - (window.performance ? performance.now() : 0));
+  setTimeout(finish, wait);
+})();
+</script>
+<div id="site-header"></div>
+<noscript><div style="padding:2rem;text-align:center">يرجى تفعيل JavaScript لتصفّح متجر ليان ستور.</div></noscript>
+
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="مسار التنقل"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">الرئيسية</a></li><li class="breadcrumb-item active" aria-current="page">تواصل معنا</li></ol></nav>
+    <h1>تواصل معنا</h1>
+    <p>يسعدنا سماعك — نرد على رسائلك يوميًا.</p>
+  </div>
+</section>
+<div class="container page-body">
+  <div class="row g-3 g-lg-4 mb-4">
+    <div class="col-sm-6 col-lg-3"><a class="contact-card" href="#" data-wa-text="مرحبًا ليان ستور 👋"><span class="ci"><i class="bi bi-whatsapp"></i></span><div><b>واتساب</b><span>ردّ سريع على طلباتك</span></div></a></div>
+    <div class="col-sm-6 col-lg-3"><a class="contact-card" href="tel:+201118636056" id="callCard"><span class="ci"><i class="bi bi-telephone"></i></span><div><b>اتصال هاتفي</b><span id="phoneText">01118636056</span></div></a></div>
+    <div class="col-sm-6 col-lg-3"><a class="contact-card" href="mailto:info@layanstore.com" id="mailCard"><span class="ci"><i class="bi bi-envelope"></i></span><div><b>البريد الإلكتروني</b><span id="mailText">info@layanstore.com</span></div></a></div>
+    <div class="col-sm-6 col-lg-3"><div class="contact-card"><span class="ci"><i class="bi bi-clock"></i></span><div><b>مواعيد العمل</b><span id="hoursText">يوميًا 10 ص – 10 م</span></div></div></div>
+  </div>
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <form id="contactForm" class="form-card" novalidate>
+        <h2>أرسلي لنا رسالة</h2>
+        <p class="text-muted small">سيتم فتح واتساب برسالتك جاهزة للإرسال.</p>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="ctName">الاسم *</label><input id="ctName" class="form-control" required minlength="3" autocomplete="name"><div class="invalid-feedback">من فضلك اكتبي اسمك.</div></div>
+          <div class="col-md-6"><label class="form-label" for="ctPhone">رقم الهاتف (اختياري)</label><input id="ctPhone" class="form-control" type="tel" dir="ltr" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel"><div class="invalid-feedback">رقم الموبايل غير صحيح.</div></div>
+          <div class="col-12"><label class="form-label" for="ctSubject">الموضوع</label>
+            <select id="ctSubject" class="form-select"><option>استفسار عن منتج</option><option>متابعة طلب</option><option>استبدال أو استرجاع</option><option>شكوى أو اقتراح</option><option>أخرى</option></select></div>
+          <div class="col-12"><label class="form-label" for="ctMessage">رسالتك *</label><textarea id="ctMessage" class="form-control" rows="4" required minlength="5"></textarea><div class="invalid-feedback">من فضلك اكتبي رسالتك.</div></div>
+        </div>
+        <button class="btn btn-wa btn-lg mt-3" type="submit"><i class="bi bi-whatsapp"></i> إرسال عبر واتساب</button>
+      </form>
+    </div>
+    <div class="col-lg-5">
+      <h2 class="h4 mb-3">أسئلة شائعة</h2>
+      <div class="accordion faq" id="faqAcc"><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0">كم يستغرق توصيل الطلب؟</button></h3>
+<div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqAcc"><div class="accordion-body">يصل الطلب عادةً خلال 2–5 أيام عمل حسب المحافظة بعد تأكيده معك عبر واتساب.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">ما هي طرق الدفع؟</button></h3>
+<div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">الدفع عند الاستلام. يتم تأكيد الطلب والتفاصيل معك عبر واتساب قبل الشحن.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">هل يمكنني استبدال المقاس؟</button></h3>
+<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">نعم، يمكن الاستبدال وفق شروط سياسة الاستبدال والاسترجاع بشرط أن تكون القطعة بحالتها الأصلية.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">كيف أختار المقاس المناسب؟</button></h3>
+<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">راسلينا على واتساب بالطول والوزن (أو عمر الطفل) وسنساعدك في اختيار المقاس الأنسب.</div></div></div><div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">هل الشحن مجاني؟</button></h3>
+<div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">الشحن مجاني للطلبات فوق قيمة محددة موضّحة في السلة، ويُحسب حسب المحافظة لباقي الطلبات.</div></div></div></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
